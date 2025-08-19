@@ -48,3 +48,11 @@ executor.shutdown();
 if (!executor.awaitTermination(5, TimeUnit.SECONDS)) {
     executor.shutdownNow();
 }
+```
+### Key Notes
+
+Use submit() for single tasks, invokeAll()/invokeAny() for batches.
+
+Always call shutdown() to avoid resource leaks.
+
+Future objects allow cancellation and result retrieval.
